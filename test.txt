@@ -1,1 +1,3 @@
 This is my very first locally created file.
+
+Then it was modified remotely. How cool is that?
